@@ -1,0 +1,34 @@
+{
+  "files": {
+    "main.css": "/portfolio_project/static/css/main.7be70ac8.css",
+    "main.js": "/portfolio_project/static/js/main.ba277fa6.js",
+    "static/js/453.91cc4bae.chunk.js": "/portfolio_project/static/js/453.91cc4bae.chunk.js",
+    "static/media/Planet Cartoon In Space Animation Background Collection Hi Res.jpeg": "/portfolio_project/static/media/Planet Cartoon In Space Animation Background Collection Hi Res.0c28268a43496ee9b0cd.jpeg",
+    "static/media/bg2.jpeg": "/portfolio_project/static/media/bg2.db1e79e2266d216ef97b.jpeg",
+    "static/media/header-img.svg": "/portfolio_project/static/media/header-img.84bf93eb20488a753440bf83d27db7bb.svg",
+    "static/media/project-img1.jpg.png": "/portfolio_project/static/media/project-img1.jpg.de9d33c50284d925d4c1.png",
+    "static/media/a415uP.webp": "/portfolio_project/static/media/a415uP.efe7840a587b8b075040.webp",
+    "static/media/contact-img.svg": "/portfolio_project/static/media/contact-img.87eac2b29352fa01abb2f9510ef6ac7e.svg",
+    "static/media/project-img3.png": "/portfolio_project/static/media/project-img3.74c985f24210c7c3c22e.png",
+    "static/media/revicons.eot": "/portfolio_project/static/media/revicons.a77de540a38981833f9e.eot",
+    "static/media/revicons.ttf": "/portfolio_project/static/media/revicons.57fd05d4ae650374c8de.ttf",
+    "static/media/project-img2.png": "/portfolio_project/static/media/project-img2.7919c6cb133da0408913.png",
+    "static/media/revicons.woff": "/portfolio_project/static/media/revicons.e8746a624ed098489406.woff",
+    "static/media/meter2.svg": "/portfolio_project/static/media/meter2.1b8f416eccd1ee162218b8528a1c5cdc.svg",
+    "static/media/meter1.svg": "/portfolio_project/static/media/meter1.c4085ff859afbd8488e9da47d4953850.svg",
+    "static/media/meter3.svg": "/portfolio_project/static/media/meter3.2201f7e4df22bc4b08180210474f28cc.svg",
+    "static/media/logo.svg": "/portfolio_project/static/media/logo.eaf3c0bc058e0ed6471ba20dc0af6da2.svg",
+    "static/media/nav-icon1.svg": "/portfolio_project/static/media/nav-icon1.2af2f66681f968eb9e0fca0340265fac.svg",
+    "static/media/nav-icon3 .svg": "/portfolio_project/static/media/nav-icon3 .e2919f57328d2495b1fc84f45454964c.svg",
+    "index.html": "/portfolio_project/index.html",
+    "static/media/nav-icon2.svg": "/portfolio_project/static/media/nav-icon2.a657959403ee65abe9f8a8b6a6752257.svg",
+    "static/media/ArrowRightCircle.svg": "/portfolio_project/static/media/ArrowRightCircle.b17b7fc068deb0c15b418d21928d99cf.svg",
+    "main.7be70ac8.css.map": "/portfolio_project/static/css/main.7be70ac8.css.map",
+    "main.ba277fa6.js.map": "/portfolio_project/static/js/main.ba277fa6.js.map",
+    "453.91cc4bae.chunk.js.map": "/portfolio_project/static/js/453.91cc4bae.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7be70ac8.css",
+    "static/js/main.ba277fa6.js"
+  ]
+}
